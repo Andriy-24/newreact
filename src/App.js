@@ -1,7 +1,11 @@
+import {Simpsons} from "./Components/Simpsons";
+import {Characters} from "./Components/Characters";
+
 const App = () => {
     return (
         <div>
-            App
+            <Simpsons/>
+            <Characters/>
         </div>
     );
 };
